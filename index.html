@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMatch - Modern Movie Explorer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-content">
+            <div class="logo">🍿 CineMatch</div>
+            
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search movies...">
+                <button id="searchBtn" aria-label="Search">🔍</button>
+            </div>
+            
+            <div class="nav-controls">
+                <button id="watchlistToggleBtn" class="pill-btn">
+                    <span class="icon">⭐</span>
+                    Watchlist <span id="watchlistCount" class="badge">0</span>
+                </button>
+                <button id="themeToggleBtn" class="icon-btn" aria-label="Toggle Theme">🌙</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Categories -->
+        <section class="filters-container">
+            <div class="filters" id="categoryFilters">
+                <button class="filter-btn active" data-genre="All">All</button>
+                <button class="filter-btn" data-genre="Action">Action</button>
+                <button class="filter-btn" data-genre="Comedy">Comedy</button>
+                <button class="filter-btn" data-genre="Drama">Drama</button>
+                <button class="filter-btn" data-genre="Sci-Fi">Sci-Fi</button>
+                <button class="filter-btn" data-genre="Horror">Horror</button>
+            </div>
+        </section>
+
+        <!-- Main Movie Content -->
+        <section class="movie-section">
+            <div class="section-header">
+                <h2 id="sectionTitle">Trending Movies</h2>
+                <div id="loadingSpinner" class="loader hidden"></div>
+            </div>
+
+            <div class="movie-grid" id="movieGrid">
+                <!-- Movie Cards injected via JS -->
+            </div>
+            
+            <div id="noResults" class="hidden message">
+                <div class="icon">🎬</div>
+                <h3>No movies found</h3>
+                <p>Try searching for another title or selecting a different category.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Movie Details Modal -->
+    <div id="movieModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModalBtn">&times;</span>
+            <div class="modal-body" id="modalBody">
+                <!-- Content injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast hidden">
+        <span id="toastIcon">✅</span>
+        <span id="toastMessage">Added to Watchlist!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

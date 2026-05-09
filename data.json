@@ -1,0 +1,110 @@
+[
+  {
+    "id": "1",
+    "title": "Inception",
+    "year": "2010",
+    "rating": "8.8",
+    "genre": ["Action", "Sci-Fi"],
+    "poster": "https://image.tmdb.org/t/p/w500/811OmqtO0ETLSyAKTEQeBvLXb9h.jpg",
+    "plot": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O., but his tragic past may doom the project and his team to disaster."
+  },
+  {
+    "id": "2",
+    "title": "The Dark Knight",
+    "year": "2008",
+    "rating": "9.0",
+    "genre": ["Action", "Drama"],
+    "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+    "plot": "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice."
+  },
+  {
+    "id": "3",
+    "title": "Interstellar",
+    "year": "2014",
+    "rating": "8.6",
+    "genre": ["Action", "Sci-Fi", "Drama"],
+    "poster": "https://image.tmdb.org/t/p/w500/gEU2QlsUUHXjNpeubpGssUiY2I6.jpg",
+    "plot": "The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the vast distances involved in an interstellar voyage."
+  },
+  {
+    "id": "4",
+    "title": "Parasite",
+    "year": "2019",
+    "rating": "8.5",
+    "genre": ["Comedy", "Drama"],
+    "poster": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
+    "plot": "All unemployed, Ki-taek's family takes peculiar interest in the wealthy and glamorous Parks for their livelihood until they get entangled in an unexpected incident."
+  },
+  {
+    "id": "5",
+    "title": "Dune",
+    "year": "2021",
+    "rating": "8.0",
+    "genre": ["Action", "Sci-Fi"],
+    "poster": "https://image.tmdb.org/t/p/w500/d5NXSklXo0qyIYkgV94XAgMIckC.jpg",
+    "plot": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people."
+  },
+  {
+    "id": "6",
+    "title": "Get Out",
+    "year": "2017",
+    "rating": "7.7",
+    "genre": ["Horror", "Mystery"],
+    "poster": "https://image.tmdb.org/t/p/w500/tFXcEccSQAmRoIdcgGOSNN2x8x.jpg",
+    "plot": "Chris and his girlfriend Rose go upstate to visit her parents for the weekend. At first, Chris reads the family's overly accommodating behavior as nervous attempts to deal with their daughter's interracial relationship, but as the weekend progresses, a series of increasingly disturbing discoveries lead him to a truth that he never could have imagined."
+  },
+  {
+    "id": "7",
+    "title": "Knives Out",
+    "year": "2019",
+    "rating": "7.9",
+    "genre": ["Comedy", "Drama"],
+    "poster": "https://image.tmdb.org/t/p/w500/pThyQovXQrwVmX9VNfDGUllqgNa.jpg",
+    "plot": "When renowned crime novelist Harlan Thrombey is found dead at his estate just after his 85th birthday, the inquisitive and debonair Detective Benoit Blanc is mysteriously enlisted to investigate."
+  },
+  {
+    "id": "8",
+    "title": "Spider-Man: Into the Spider-Verse",
+    "year": "2018",
+    "rating": "8.4",
+    "genre": ["Action", "Comedy", "Sci-Fi"],
+    "poster": "https://image.tmdb.org/t/p/w500/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+    "plot": "Teen Miles Morales becomes the Spider-Man of his universe, and must join with five spider-powered individuals from other dimensions to stop a threat for all realities."
+  },
+  {
+    "id": "9",
+    "title": "A Quiet Place",
+    "year": "2018",
+    "rating": "7.5",
+    "genre": ["Horror", "Sci-Fi"],
+    "poster": "https://image.tmdb.org/t/p/w500/nAU74GmpUk7t5iklEp3bufwDq4n.jpg",
+    "plot": "A family is forced to live in silence while hiding from creatures that hunt by sound."
+  },
+  {
+    "id": "10",
+    "title": "Mad Max: Fury Road",
+    "year": "2015",
+    "rating": "8.1",
+    "genre": ["Action", "Sci-Fi"],
+    "poster": "https://image.tmdb.org/t/p/w500/hA2ple9q4cbBUGmVG3bHIuA8Uj0.jpg",
+    "plot": "An apocalyptic story set in the furthest reaches of our planet, in a stark desert landscape where humanity is broken, and most everyone is crazed fighting for the necessities of life."
+  },
+  {
+    "id": "11",
+    "title": "The Truman Show",
+    "year": "1998",
+    "rating": "8.2",
+    "genre": ["Comedy", "Drama"],
+    "poster": "https://image.tmdb.org/t/p/w500/vuza0WqY239yBFOadqZzABHFs07.jpg",
+    "plot": "An insurance salesman discovers his whole life is actually a reality TV show."
+  },
+  {
+    "id": "12",
+    "title": "Avengers: Endgame",
+    "year": "2019",
+    "rating": "8.4",
+    "genre": ["Action", "Sci-Fi"],
+    "poster": "https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg",
+    "plot": "After the devastating events of Infinity War, the universe is in ruins. With the help of remaining allies, the Avengers assemble once more in order to reverse Thanos' actions and restore balance to the universe."
+  }
+]
